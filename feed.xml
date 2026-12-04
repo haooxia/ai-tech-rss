@@ -5,7 +5,7 @@
     <link>https://github.com/haooxia/ai-tech-rss</link>
     <description>ChatGPT 每日生成的 AI 技术情报简报，聚焦 AI 模型、端侧推理、移动端部署与模型优化。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 09:43:14 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:48:04 +0800</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/haooxia/ai-tech-rss/main/feed.xml" rel="self" type="application/rss+xml"/>
     
     
@@ -44,7 +44,7 @@
     
   
     
-  <item><title>AI 技术情报简报｜2026-12-04</title><link>https://github.com/haooxia/ai-tech-rss/blob/main/posts/2026-12-04.md</link><guid isPermaLink="true">https://github.com/haooxia/ai-tech-rss/blob/main/posts/2026-12-04.md</guid><pubDate>Fri, 04 Dec 2026 09:43:14 +0800</pubDate><category>On-device AI</category><category>ASR</category><category>Runtime</category><description>VisionPsy2 490M/850M 手机视觉模型；BlackBear 47.6M 中文 ASR 与 OpenThai 2.1；LiteRT-LM v0.20.1 及 MedGemma 2；MobileLLM-R2 与 MiniMax M4。</description></item>
+  <item><title>AI 技术情报简报｜2026-12-04</title><link>https://github.com/haooxia/ai-tech-rss/blob/main/posts/2026-12-04.md</link><guid isPermaLink="true">https://github.com/haooxia/ai-tech-rss/blob/main/posts/2026-12-04.md</guid><pubDate>Fri, 04 Dec 2026 09:48:04 +0800</pubDate><category>On-device AI</category><category>ASR</category><category>Runtime</category><description>VisionPsy2 490M/850M 真机数据；BlackBear 47.6M ASR 与榜单 v1.17.2；Salesforce 语音模型；LiteRT-LM v0.20.1 与 MedGemma 2。</description></item>
     <item><title>AI 技术情报简报｜2026-12-03</title><link>https://github.com/haooxia/ai-tech-rss/blob/main/posts/2026-12-03.md</link><guid isPermaLink="true">https://github.com/haooxia/ai-tech-rss/blob/main/posts/2026-12-03.md</guid><pubDate>Thu, 03 Dec 2026 09:15:58 +0800</pubDate><category>Speech AI</category><category>On-device AI</category><category>Agent</category><description>Gemini 4 Live 与同传升级；Fish Audio 第二代 ASR、33M Typhoon 热词识别；MolmoWeb 2 和 EmbeddingNandi；Dots 扩展至 Plus。</description></item>
     <item><title>AI 技术情报简报｜2026-12-02</title><link>https://github.com/haooxia/ai-tech-rss/blob/main/posts/2026-12-02.md</link><guid isPermaLink="true">https://github.com/haooxia/ai-tech-rss/blob/main/posts/2026-12-02.md</guid><pubDate>Wed, 02 Dec 2026 09:07:38 +0800</pubDate><category>On-device AI</category><category>Speech AI</category><category>LLM</category><description>Olmicro 275M–2.7B混合架构；T-Decision-1与DR Tulu 2；Voxtral ASR技术报告与轻量TTS实测；Step 5、Amazon Ergo发布。</description></item>
     <item><title>AI 技术情报简报｜2026-12-01</title><link>https://github.com/haooxia/ai-tech-rss/blob/main/posts/2026-12-01.md</link><guid isPermaLink="true">https://github.com/haooxia/ai-tech-rss/blob/main/posts/2026-12-01.md</guid><pubDate>Tue, 01 Dec 2026 09:16:03 +0800</pubDate><category>Multimodal</category><category>Speech AI</category><category>On-device AI</category><description>Clipstral 1.24B 多模态检索；IBM Granite 轻量文档模型；Qwen-Audio-Jev、RightNow Duplex 与 Arm CPU TTS；小米视觉微调与华为音频芯片。</description></item>
